@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/store-client/static/css/main.e36f1e0d.css",
+    "main.js": "/store-client/static/js/main.a2e41125.js",
+    "index.html": "/store-client/index.html",
+    "main.e36f1e0d.css.map": "/store-client/static/css/main.e36f1e0d.css.map",
+    "main.a2e41125.js.map": "/store-client/static/js/main.a2e41125.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e36f1e0d.css",
+    "static/js/main.a2e41125.js"
+  ]
+}
