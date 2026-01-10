@@ -1,2 +1,2 @@
-Also backend availible at https://online-store-hq2t.onrender.com/api
-Dashboard for backend access https://dashboard.render.com/web/srv-d5hcv06mcj7s73av70kg/logs?r=1h
+- Also backend availible at https://online-store-hq2t.onrender.com/api
+- Dashboard for backend access https://dashboard.render.com/web/srv-d5hcv06mcj7s73av70kg/logs?r=1h
